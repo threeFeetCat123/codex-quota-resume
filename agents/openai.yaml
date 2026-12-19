@@ -1,0 +1,4 @@
+interface:
+  display_name: "Codex Quota Resume"
+  short_description: "Manage local Codex recovery after quota resets"
+  default_prompt: "Use $codex-quota-resume to check whether this host is ready to resume Codex work after a quota reset."

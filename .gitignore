@@ -1,0 +1,39 @@
+# Python and local test output
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.coverage
+.venv/
+build/
+dist/
+stage-*/
+check-*/
+test-auto-*/
+tmp*/
+*.log
+*.tmp
+*.zip
+
+# Never publish local application state or credentials
+.codex/
+.codex-runner/
+.codex-quota-resume/
+auto/
+data/
+.env
+.env.*
+auth.json
+hooks.json
+settings.json
+jobs.json
+*.sqlite*
+*.jsonl
+*.key
+*.pem
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
